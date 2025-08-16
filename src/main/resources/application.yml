@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring-vroom
+  vroom:
+    binary: /usr/local/bin/vroom
+    timeout-seconds: 30
+    max-concurrent: 2
+server:
+  compression:
+    enabled: true
+    min-response-size: 2048
+    mime-types: text/html,text/xml,text/plain,text/css,application/json
